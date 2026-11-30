@@ -1,0 +1,4 @@
+Test,Statistic,P_Value,Significant
+Late vs On-Time Review Scores,150680825.5,0.0,True
+Delivery Delay vs Review Scores,-0.17566941207881423,0.0,True
+Payment Value Across Payment Types,5499.11066176846,0.0,True
